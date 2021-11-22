@@ -1,1 +1,1 @@
-Welcome to the DayOfWeekExtensions wiki!
+Welcome to the Day Of Week Extensions wiki!
